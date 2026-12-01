@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# 生成的中频与中间数据
+*.bin
+*.mat
+*.rnx
+if_data/
+output/
+*.csv

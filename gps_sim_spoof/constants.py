@@ -1,0 +1,30 @@
+"""GPS L1 C/A constants aligned with the MATLAB receiver."""
+
+C = 299792458.0
+F_CA = 1.023e6
+# 1540 * 1.023e6 = 1_575_420_000 exactly, so the code/carrier ratio is 1540.
+F_L1 = 1540.0 * F_CA
+CODE_PERIOD_CHIPS = 1023.0
+NAV_BIT_S = 0.020
+SUBFRAME_S = 6.0
+CHIP_M = C / F_CA
+
+MU = 3.986005e14
+OMEGA_E = 7.2921151467e-5
+F_REL = -4.442807633e-10
+GPS_PI = 3.1415926535898
+HALF_WEEK = 302400.0
+WEEK_S = 604800.0
+
+RE = 6378137.0
+FLATTENING = 1.0 / 298.257
+E2 = FLATTENING * (2.0 - FLATTENING)
+G0 = 9.7803267715
+
+ALLOWED_FS = (2.5e6, 5.0e6, 10.0e6, 25.0e6)
+DEFAULT_FS = 25.0e6
+
+# int16 full scale. 6 dB of headroom is a factor of about 2.
+INT16_FULL_SCALE = 32767.0
+DEFAULT_HEADROOM_DB = 6.0
+DEFAULT_CLIP_LIMIT = 1.0e-4
